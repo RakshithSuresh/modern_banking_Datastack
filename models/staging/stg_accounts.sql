@@ -1,4 +1,4 @@
-{{ config(materialized = 'view', schema = 'CURATED') }}
+{{ config(materialized = 'view') }}
 
 with ranked as (
 
