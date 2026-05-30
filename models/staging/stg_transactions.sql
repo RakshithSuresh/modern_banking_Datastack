@@ -1,4 +1,4 @@
-{{ config(materialized = 'view', schema = 'CURATED') }}
+{{ config(materialized = 'view') }}
 
 select distinct
     raw_data:id::number(38,0)                  as transaction_id,
